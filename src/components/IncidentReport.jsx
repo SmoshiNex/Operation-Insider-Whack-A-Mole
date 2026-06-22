@@ -77,6 +77,21 @@ export default function IncidentReport() {
         </div>
       </div>
 
+      {/* Investigators */}
+      <div className={s.investigators}>
+        <p className={s.invLabel}>// ASSIGNED INVESTIGATORS</p>
+        <div className={s.invGrid}>
+          <div className={s.invItem}>
+            <span className={s.invId}>INV-01</span>
+            <span className={s.invName}>Miravilla, Francis John D.</span>
+          </div>
+          <div className={s.invItem}>
+            <span className={s.invId}>INV-02</span>
+            <span className={s.invName}>Usman, Albriane Jay E.</span>
+          </div>
+        </div>
+      </div>
+
       {/* Two-column: Affected Areas + Initial Findings */}
       <div className={s.columns}>
         <div className={s.col}>

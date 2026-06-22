@@ -294,6 +294,21 @@
   text-transform: uppercase;
 }
 
+.footerRule {
+  border: none;
+  border-top: 1px solid rgba(30, 58, 95, 0.5);
+  margin: 0.75rem auto;
+  width: 40%;
+}
+
+.footerNames {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: rgba(240, 246, 255, 0.35);
+  line-height: 1.8;
+}
+
 @media (max-width: 768px) {
   .reportTitle {
     font-size: 1.4rem;

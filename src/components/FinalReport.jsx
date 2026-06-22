@@ -320,6 +320,9 @@ export default function FinalReport() {
         <p className={s.footerMono}>CASE FILE #02 — OPERATION INSIDER WHACK-A-MOLE</p>
         <p className={s.footerMono}>CLASSIFICATION: RESTRICTED — IT SECURITY DIVISION</p>
         <p className={s.footerMono}>REPORT STATUS: FINAL — ACTIVE INVESTIGATION</p>
+        <hr className={s.footerRule} />
+        <p className={s.footerMono}>PREPARED BY</p>
+        <p className={s.footerNames}>Miravilla, Francis John D. &nbsp;·&nbsp; Usman, Albriane Jay E.</p>
       </div>
     </motion.div>
   );

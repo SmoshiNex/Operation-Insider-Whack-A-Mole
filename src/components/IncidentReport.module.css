@@ -117,6 +117,57 @@
   color: var(--amber);
 }
 
+/* ─── Investigators ─────────────────────────────── */
+.investigators {
+  margin-bottom: 2.25rem;
+}
+
+.invLabel {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  font-weight: 500;
+  margin-bottom: 0.625rem;
+  text-transform: uppercase;
+}
+
+.invGrid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.invItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: rgba(1, 4, 9, 0.4);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: 0 4px 4px 0;
+  padding: 0.625rem 1rem;
+  flex: 1;
+  min-width: 220px;
+}
+
+.invId {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--green);
+  flex-shrink: 0;
+}
+
+.invName {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
+
 /* ─── Two columns ───────────────────────────────── */
 .columns {
   display: flex;
