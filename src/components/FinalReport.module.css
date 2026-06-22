@@ -1,0 +1,315 @@
+.report {
+  padding-bottom: 4rem;
+}
+
+.topEyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+.reportTitle {
+  font-family: var(--font-sans);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.375rem;
+  line-height: 1.2;
+}
+
+.reportSubtitle {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2.5rem 0;
+}
+
+.section {
+  margin-bottom: 0;
+}
+
+.sectionEyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  font-weight: 500;
+  margin-bottom: 0.375rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+.subsection {
+  margin-bottom: 2rem;
+}
+
+.subsectionEyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  color: var(--blue);
+  font-weight: 500;
+  margin-bottom: 0.375rem;
+}
+
+.subsectionTitle {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.875rem;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table th {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  text-align: left;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--border);
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.02);
+  white-space: nowrap;
+}
+
+.table td {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--text);
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(30, 58, 95, 0.5);
+  vertical-align: top;
+  line-height: 1.65;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.monoCell {
+  font-family: var(--font-mono) !important;
+  font-size: 0.72rem !important;
+  color: var(--muted) !important;
+  white-space: nowrap;
+}
+
+.domainBadge {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--blue);
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  padding: 0.2rem 0.5rem;
+  border-radius: 2px;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.failureList {
+  list-style: none;
+  counter-reset: failure-counter;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0;
+}
+
+.failureList li {
+  counter-increment: failure-counter;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: rgba(240, 246, 255, 0.85);
+  line-height: 1.75;
+  padding-left: 2.25rem;
+  position: relative;
+}
+
+.failureList li::before {
+  content: counter(failure-counter, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--red);
+  top: 0.3rem;
+  letter-spacing: 0.05em;
+}
+
+.failureList li strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.forensicPhases {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.forensicPhase {
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(30, 58, 95, 0.5);
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.forensicPhase:last-child {
+  border-bottom: none;
+}
+
+.forensicLabel {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--green);
+  min-width: 10.5rem;
+  flex-shrink: 0;
+  padding-top: 0.25rem;
+  text-transform: uppercase;
+}
+
+.forensicText {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: rgba(240, 246, 255, 0.85);
+  line-height: 1.75;
+}
+
+.bodyText {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: rgba(240, 246, 255, 0.85);
+  line-height: 1.8;
+}
+
+.bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0;
+}
+
+.bullets li {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: rgba(240, 246, 255, 0.85);
+  line-height: 1.75;
+  padding-left: 1.375rem;
+  position: relative;
+}
+
+.bullets li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--green);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  top: 0.05rem;
+}
+
+.recommendation {
+  margin-bottom: 1.25rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--blue);
+  border-radius: 0 4px 4px 0;
+}
+
+.recHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.recNum {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--blue);
+  flex-shrink: 0;
+}
+
+.recTitle {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.reportFooter {
+  text-align: center;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: rgba(1, 4, 9, 0.5);
+}
+
+.footerMono {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  color: rgba(139, 148, 158, 0.4);
+  line-height: 2;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .reportTitle {
+    font-size: 1.4rem;
+  }
+
+  .forensicPhase {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .forensicLabel {
+    min-width: unset;
+  }
+
+  .recHeader {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
